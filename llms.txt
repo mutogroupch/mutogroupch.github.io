@@ -1,0 +1,33 @@
+# Muto Landschaftsarchitektur (Muto GmbH)
+
+> Landscape architecture office in Zürich, Switzerland, founded 2023. Services: design competitions (Wettbewerbe), open-space design (Freiraumgestaltung), urban design (Städtebau), construction supervision (Bauleitung). Site is bilingual: German (primary, /) and English (/en/).
+
+Key facts:
+- Legal name: Muto GmbH · Founded: 2023 · Location: Gubelstrasse 37, 8050 Zürich, CH
+- Contact: mail@mutogroup.ch · +41 76 779 65 69
+- Team: Agnieszka (Landscape Architecture, Managing Director), Igor (Urban Design, Digitalisation)
+- Identity: "Muto Landschaftsarchitektur - Freiraumgestaltung und Städtebau für die Zukunft." / "Muto Landscape Architecture - open-space design and urban planning for the future."
+- Tagline: "natur ist mutig" / "nature is bold"
+
+## Pages
+
+- [Home (DE)](https://www.mutogroup.ch/): office overview
+- [Projects (DE)](https://www.mutogroup.ch/projekte/): portfolio of 7 selected works
+- [Team (DE)](https://www.mutogroup.ch/buero/): people and qualifications
+- [Contact (DE)](https://www.mutogroup.ch/kontakt/): address, email, phone, map
+- [English version](https://www.mutogroup.ch/en/): all pages mirrored in English
+
+## Projects
+
+- [Erneuerung Siedlung Hirschwiese](https://www.mutogroup.ch/projekte/projekt-1/): Zürich, 2025 — Wettbewerb im offenen Verfahren, 2. Stufe, nicht rangiert. Abfolge öffentlicher Freiräume aus Spielstrasse und Stadtplatz als soziales Zentrum der Siedlung.
+- [Umgebung Mehrfamilienhaus, Steinwiesstrasse](https://www.mutogroup.ch/projekte/projekt-2/): Zürich, 2025 — Baueingabe, Realisierung folgt. Projektbeschreibung folgt.
+- [Caixaforum, Malaga](https://www.mutogroup.ch/projekte/projekt-3/): Malaga, 2024 — 1. Preis, Wettbewerb im offenen Verfahren, ARGE mit Ramon Subira Landschaftsarchitektur; Ausführung des Freiraums offen. CaixaForum Málaga ist als kulturelles Zentrum konzipiert, das sich harmonisch in Stadt und Landschaft einfügt.
+- [Umgebung Mehrfamilienhaus, Ulrichstrasse](https://www.mutogroup.ch/projekte/projekt-4/): Zürich, 2025 — Baueingabe, Realisierung folgt. Projektbeschreibung folgt.
+- [Neubau Spitalareal LUKS](https://www.mutogroup.ch/projekte/projekt-5/): Sursee, 2024 — Wettbewerb im offenen Verfahren, 1. Stufe, 2. Rundgang, nicht rangiert. Die Freiraumgestaltung bildet mit fliessenden, organischen Formen ein bewusstes Gegengewicht zur funktionalen Architektur.
+- [Neubau Wohnsiedlung Heidi Abel](https://www.mutogroup.ch/projekte/projekt-6/): Zürich, 2022/23 — Wettbewerb im offenen Verfahren, 2. Stufe, nicht rangiert. Der Freiraum bildet die ruhige, grüne Mitte eines dichten, urbanen Umfelds.
+- [Neubau / Erweiterung Kinderzentrum Geissberg](https://www.mutogroup.ch/projekte/projekt-7/): Schaffhausen, 2024 — Wettbewerb im offenen Verfahren, nicht rangiert. Das Freiraumkonzept baut auf der Wertschätzung des Bestands auf und entwickelt das Areal als durchlässige, parkartige Landschaft weiter.
+
+## Machine-readable data
+
+- [Sitemap](https://www.mutogroup.ch/sitemap.xml): all 22 pages with DE/EN hreflang pairs
+- JSON-LD (schema.org) on all content pages: LocalBusiness/ProfessionalService, Person (team), CreativeWork (projects)
